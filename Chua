@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giới Thiệu Đền Chùa</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Times New Roman", serif;
+}
+
+body{
+  overflow-x:hidden;
+}
+
+/* ===== INTRO ===== */
+#intro{
+  position:fixed;
+  width:100%;
+  height:100vh;
+  background:url("https://images.unsplash.com/photo-1549880338-65ddcdfd017b") center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  z-index:9999;
+  animation: slideUp 1.8s ease forwards;
+  animation-delay:5s;
+}
+
+/* Lớp phủ tối */
+#intro::after{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.65));
+  top:0;
+  left:0;
+}
+
+/* Nội dung intro */
+.intro-content{
+  position:relative;
+  text-align:center;
+  opacity:0;
+  transform:scale(1.1);
+  animation: fadeZoom 3.5s ease forwards;
+}
+
+/* Tiêu đề lớn */
+.intro-content h1{
+  font-size:46px;
+  letter-spacing:6px;
+  margin-bottom:20px;
+}
+
+/* Gạch vàng trang trí */
+.line{
+  width:120px;
+  height:2px;
+  background:#c9a227;
+  margin:20px auto;
+  opacity:0;
+  animation: fadeIn 2s ease forwards;
+  animation-delay:1.5s;
+}
+
+/* Phụ đề */
+.intro-content p{
+  font-size:18px;
+  letter-spacing:3px;
+  opacity:0;
+  animation: fadeIn 2s ease forwards;
+  animation-delay:2s;
+}
+
+/* Hiệu ứng xuất hiện */
+@keyframes fadeZoom{
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}
+
+@keyframes fadeIn{
+  to{opacity:1;}
+}
+
+/* Trượt intro lên */
+@keyframes slideUp{
+  to{
+    transform:translateY(-100%);
+  }
+}
+
+/* ===== NỘI DUNG CHÍNH ===== */
+.content{
+  padding:120px 20px;
+  text-align:center;
+  background:#f5f1ea;
+}
+
+.content h2{
+  font-size:32px;
+  margin-bottom:20px;
+  color:#5a3e1b;
+}
+
+.content p{
+  font-size:18px;
+  max-width:700px;
+  margin:auto;
+  line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+  <div class="intro-content">
+    <h1>ĐÌNH CỔ TRUYỀN</h1>
+    <div class="line"></div>
+    <p>Nét Đẹp Văn Hóa & Tâm Linh Việt</p>
+  </div>
+</div>
+
+<div class="content">
+  <h2>Giới Thiệu</h2>
+  <p>
+    Đây là phần nội dung chính của website.
+    Sau khi hiệu ứng mở đầu kết thúc, trang sẽ trượt lên mượt mà.
+  </p>
+</div>
+
+</body>
+</html>
